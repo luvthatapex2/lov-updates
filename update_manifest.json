@@ -1,11 +1,11 @@
 {
-    "pkg_sha256": "c489c9691a34c37352c035f6a8241b362c8419ae6ed10225e2c5e9ffeb3977ad", 
-    "version": "26.11.16", 
+    "pkg_sha256": "6888697ab9cb36079d41af1944cc7a1e9f872d595b02ec75b5a99fc25451ff1d", 
+    "version": "26.12.01", 
     "update_type": "full", 
-    "pkg_url": "https://github.com/luvthatapex2/lov-updates/releases/download/latest-update/lov-gamecode_26.11.16.pkg", 
-    "json_url": "https://raw.githubusercontent.com/luvthatapex2/lov-updates/main/update_manifest.json", 
-    "pkg_size": 1104959448, 
-    "release_date": "2026-11-15T07:09:14.456000", 
-    "notes": "Legends of Valhalla game update 26.11.16", 
-    "pkg_filename": "lov-gamecode_26.11.16.pkg"
+    "pkg_url": "https://github.com/luvthatapex2/lov-updates/releases/download/latest-update/lov-gamecode_26.12.01.pkg", 
+    "json_url": "", 
+    "pkg_size": 1105291944, 
+    "release_date": "2026-11-30T07:44:50.988000", 
+    "notes": "Legends of Valhalla game update 26.12.01", 
+    "pkg_filename": "lov-gamecode_26.12.01.pkg"
 }
